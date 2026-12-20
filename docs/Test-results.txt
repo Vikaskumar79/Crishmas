@@ -1,0 +1,18 @@
+test_30_second_loop (test_game.ExtraChecks.test_30_second_loop) ... ok
+test_all_gift_sprites (test_game.ExtraChecks.test_all_gift_sprites) ... ok
+test_all_states (test_game.ExtraChecks.test_all_states) ... ok
+test_muted_missing_photo (test_game.ExtraChecks.test_muted_missing_photo) ... ok
+test_replay (test_game.ExtraChecks.test_replay) ... ok
+test_intro (test_game.TestGame.test_intro) ... ok
+test_jump (test_game.TestGame.test_jump) ... ok
+test_key_controls (test_game.TestGame.test_key_controls) ... ok
+test_layout (test_game.TestGame.test_layout) ... ok
+test_orders (test_game.TestGame.test_orders) ... ok
+test_recovery (test_game.TestGame.test_recovery) ... ok
+test_save_watch (test_game.TestGame.test_save_watch) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.135s
+
+OK
+Linux dummy display and mixer startup passed. Windows launch not tested.
